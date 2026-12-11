@@ -1,0 +1,29 @@
+{
+  "id": "twilight-sword",
+  "title": "Twilight Sword",
+  "description": "An unoffical Twilight Sword system for FoundryVTT",
+  "version": "0.0.0",
+  "compatibility": {
+    "minimum": 14,
+    "verified": 14
+  },
+  "authors": [],
+  "esmodules": ["module/ts-main.mjs"],
+  "styles": ["styles/ts.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "champion": {}
+    }
+  },
+  "primaryTokenAttribute": "resources.hearts",
+  "secondaryTokenAttribute": "resources.stamina",
+  "manifest": "https://github.com/Naamori/testing-module/releases/latest/download/system.json",
+  "download": "https://github.com/Naamori/testing-module/releases/download/0.0.0/twilight-sword.zip"
+}

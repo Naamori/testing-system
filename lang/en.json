@@ -1,0 +1,21 @@
+{
+  "TYPES": {
+    "Actor": {
+      "champion": "Champion"
+    }
+  },
+  "TS": {
+    "Stats": {
+      "Strength": "Strength",
+      "Agility": "Agility",
+      "Vitality": "Vitality",
+      "Perception": "Perception",
+      "Will": "Will",
+      "Knowledge": "Knowledge",
+      "Charisma": "Charisma",
+      "Stealth": "Stealth",
+      "Hearts": "Hearts",
+      "Stamina": "Stamina"
+    }
+  }
+}
